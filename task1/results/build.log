@@ -1,0 +1,112 @@
+ ✔ monolith                    Built                                                                                                                                           0.0s 
+ ✔ Container hotelio-db        Created                                                                                                                                         0.7s 
+ ✔ Container hotelio-monolith  Recreated                                                                                                                                       0.9s 
+Attaching to hotelio-db, hotelio-monolith
+hotelio-db        | The files belonging to this database system will be owned by user "postgres".
+hotelio-db        | This user must also own the server process.
+hotelio-db        | 
+hotelio-db        | The database cluster will be initialized with locale "en_US.utf8".
+hotelio-db        | The default database encoding has accordingly been set to "UTF8".
+hotelio-db        | The default text search configuration will be set to "english".
+hotelio-db        | 
+hotelio-db        | Data page checksums are disabled.
+hotelio-db        | 
+hotelio-db        | fixing permissions on existing directory /var/lib/postgresql/data ... ok
+hotelio-db        | creating subdirectories ... ok
+hotelio-db        | selecting dynamic shared memory implementation ... posix
+hotelio-db        | selecting default max_connections ... 100
+hotelio-db        | selecting default shared_buffers ... 128MB
+hotelio-db        | selecting default time zone ... Etc/UTC
+hotelio-db        | creating configuration files ... ok
+hotelio-db        | running bootstrap script ... ok
+hotelio-db        | performing post-bootstrap initialization ... ok
+hotelio-db        | initdb: warning: enabling "trust" authentication for local connections
+hotelio-db        | initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+hotelio-db        | syncing data to disk ... ok
+hotelio-db        | 
+hotelio-db        | 
+hotelio-db        | Success. You can now start the database server using:
+hotelio-db        | 
+hotelio-db        |     pg_ctl -D /var/lib/postgresql/data -l logfile start
+hotelio-db        | 
+hotelio-monolith  | 
+hotelio-monolith  |   .   ____          _            __ _ _
+hotelio-monolith  |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+hotelio-monolith  | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+hotelio-monolith  |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+hotelio-monolith  |   '  |____| .__|_| |_|_| |_\__, | / / / /
+hotelio-monolith  |  =========|_|==============|___/=/_/_/_/
+hotelio-monolith  |  :: Spring Boot ::                (v3.2.5)
+hotelio-monolith  | 
+hotelio-db        | waiting for server to start....2026-04-13 19:24:29.730 UTC [48] LOG:  starting PostgreSQL 15.17 (Debian 15.17-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+hotelio-db        | 2026-04-13 19:24:29.741 UTC [48] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+hotelio-db        | 2026-04-13 19:24:29.779 UTC [51] LOG:  database system was shut down at 2026-04-13 19:24:28 UTC
+hotelio-db        | 2026-04-13 19:24:29.802 UTC [48] LOG:  database system is ready to accept connections
+hotelio-db        |  done
+hotelio-db        | server started
+hotelio-monolith  | 2026-04-13T19:24:30.936Z  INFO 1 --- [           main] c.hotelio.monolith.MonolithApplication   : Starting MonolithApplication v1.0.0 using Java 17.0.18 with PID 1 (/app/app.jar started by root in /app)
+hotelio-monolith  | 2026-04-13T19:24:30.959Z  INFO 1 --- [           main] c.hotelio.monolith.MonolithApplication   : No active profile set, falling back to 1 default profile: "default"
+hotelio-db        | CREATE DATABASE
+hotelio-db        | 
+hotelio-db        | 
+hotelio-db        | /usr/local/bin/docker-entrypoint.sh: ignoring /docker-entrypoint-initdb.d/*
+hotelio-db        | 
+hotelio-db        | 2026-04-13 19:24:31.090 UTC [48] LOG:  received fast shutdown request
+hotelio-db        | waiting for server to shut down....2026-04-13 19:24:31.099 UTC [48] LOG:  aborting any active transactions
+hotelio-db        | 2026-04-13 19:24:31.107 UTC [48] LOG:  background worker "logical replication launcher" (PID 54) exited with exit code 1
+hotelio-db        | 2026-04-13 19:24:31.110 UTC [49] LOG:  shutting down
+hotelio-db        | 2026-04-13 19:24:31.116 UTC [49] LOG:  checkpoint starting: shutdown immediate
+hotelio-db        | 2026-04-13 19:24:31.317 UTC [49] LOG:  checkpoint complete: wrote 922 buffers (5.6%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.118 s, sync=0.064 s, total=0.207 s; sync files=301, longest=0.009 s, average=0.001 s; distance=4239 kB, estimate=4239 kB
+hotelio-db        | 2026-04-13 19:24:31.327 UTC [48] LOG:  database system is shut down
+hotelio-db        |  done
+hotelio-db        | server stopped
+hotelio-db        | 
+hotelio-db        | PostgreSQL init process complete; ready for start up.
+hotelio-db        | 
+hotelio-db        | 2026-04-13 19:24:31.435 UTC [1] LOG:  starting PostgreSQL 15.17 (Debian 15.17-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+hotelio-db        | 2026-04-13 19:24:31.436 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+hotelio-db        | 2026-04-13 19:24:31.436 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+hotelio-db        | 2026-04-13 19:24:31.452 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+hotelio-db        | 2026-04-13 19:24:31.469 UTC [64] LOG:  database system was shut down at 2026-04-13 19:24:31 UTC
+hotelio-db        | 2026-04-13 19:24:31.485 UTC [1] LOG:  database system is ready to accept connections
+hotelio-monolith  | 2026-04-13T19:24:32.613Z  INFO 1 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+hotelio-monolith  | 2026-04-13T19:24:32.755Z  INFO 1 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 121 ms. Found 5 JPA repository interfaces.
+hotelio-monolith  | 2026-04-13T19:24:33.460Z  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+hotelio-monolith  | 2026-04-13T19:24:33.481Z  INFO 1 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+hotelio-monolith  | 2026-04-13T19:24:33.482Z  INFO 1 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+hotelio-monolith  | 2026-04-13T19:24:33.566Z  INFO 1 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+hotelio-monolith  | 2026-04-13T19:24:33.568Z  INFO 1 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2273 ms
+hotelio-monolith  | 2026-04-13T19:24:33.793Z  INFO 1 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+hotelio-monolith  | 2026-04-13T19:24:33.875Z  INFO 1 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+hotelio-monolith  | 2026-04-13T19:24:33.921Z  INFO 1 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+hotelio-monolith  | 2026-04-13T19:24:34.251Z  INFO 1 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+hotelio-monolith  | 2026-04-13T19:24:34.298Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+hotelio-monolith  | 2026-04-13T19:24:34.542Z  INFO 1 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@47a3d56a
+hotelio-monolith  | 2026-04-13T19:24:34.545Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+hotelio-monolith  | 2026-04-13T19:24:35.839Z  INFO 1 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+hotelio-monolith  | Hibernate: drop table if exists app_user cascade
+hotelio-monolith  | 2026-04-13T19:24:35.868Z  WARN 1 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+hotelio-monolith  | 2026-04-13T19:24:35.868Z  WARN 1 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : table "app_user" does not exist, skipping
+hotelio-monolith  | Hibernate: drop table if exists booking cascade
+hotelio-monolith  | 2026-04-13T19:24:35.869Z  WARN 1 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+hotelio-monolith  | 2026-04-13T19:24:35.869Z  WARN 1 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : table "booking" does not exist, skipping
+hotelio-monolith  | Hibernate: drop table if exists hotel cascade
+hotelio-monolith  | 2026-04-13T19:24:35.870Z  WARN 1 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+hotelio-monolith  | 2026-04-13T19:24:35.870Z  WARN 1 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : table "hotel" does not exist, skipping
+hotelio-monolith  | Hibernate: drop table if exists promo_code cascade
+hotelio-monolith  | 2026-04-13T19:24:35.871Z  WARN 1 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+hotelio-monolith  | 2026-04-13T19:24:35.871Z  WARN 1 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : table "promo_code" does not exist, skipping
+hotelio-monolith  | Hibernate: drop table if exists review cascade
+hotelio-monolith  | 2026-04-13T19:24:35.872Z  WARN 1 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+hotelio-monolith  | 2026-04-13T19:24:35.872Z  WARN 1 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : table "review" does not exist, skipping
+hotelio-monolith  | Hibernate: create table app_user (active boolean not null, blacklisted boolean not null, city varchar(255), email varchar(255), id varchar(255) not null, name varchar(255), status varchar(255), primary key (id))
+hotelio-monolith  | Hibernate: create table booking (discount_percent float(53), price float(53) not null, created_at timestamp(6) with time zone, id bigserial not null, hotel_id varchar(255), promo_code varchar(255), user_id varchar(255), primary key (id))
+hotelio-monolith  | Hibernate: create table hotel (fully_booked boolean not null, operational boolean not null, rating float(53) not null, description varchar(1000), city varchar(255), id varchar(255) not null, primary key (id))
+hotelio-monolith  | Hibernate: create table promo_code (discount float(53) not null, expired boolean not null, valid_until date, vip_only boolean not null, code varchar(255) not null, description varchar(255), primary key (code))
+hotelio-monolith  | Hibernate: create table review (created_at date, rating integer not null, text varchar(2000), hotel_id varchar(255), id varchar(255) not null, user_id varchar(255), primary key (id))
+hotelio-monolith  | 2026-04-13T19:24:35.990Z  INFO 1 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+hotelio-monolith  | 2026-04-13T19:24:36.433Z  WARN 1 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+hotelio-monolith  | 2026-04-13T19:24:37.111Z  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+hotelio-monolith  | 2026-04-13T19:24:37.131Z  INFO 1 --- [           main] c.hotelio.monolith.MonolithApplication   : Started MonolithApplication in 8.22 seconds (process running for 9.507)
+hotelio-monolith  | ➡️  BookingService beans:
+hotelio-monolith  |     - bookingService: class com.hotelio.monolith.service.BookingService
